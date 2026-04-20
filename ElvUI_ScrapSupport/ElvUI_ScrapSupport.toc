@@ -1,7 +1,7 @@
-## Interface: 110207, 50500, 11507
+## Interface: 120001, 50502, 38000, 20505, 11508
 ## Title: |cff1784d1ElvUI|r |cff00FF98Scrap|r |cffA330C9Support|r
 ## Author: Repooc
-## Version: 2.1
+## Version: 2.2
 ## RequiredDeps: ElvUI, Scrap
 ## DefaultState: Enabled
 ## X-Curse-Project-ID: 1033962
