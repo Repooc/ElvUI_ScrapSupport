@@ -51,7 +51,7 @@ function SS:GetOptions()
 	rrp.args.scrapsupport = options
 
 	options.args.version = ACH:Header(title..' — |cff99ff33'..SS.versionString..'|r', 0)
-	options.args.description = ACH:Description(L["Scrap Support displays Scrap's junk icons and glow in ElvUI bags. Configure junk rules and markers in Scrap."], 1, 'medium')
+	options.args.description = ACH:Description(L["Scrap Support displays Scrap's junk icons and glow in ElvUI bags and banks. Configure junk rules and markers in Scrap."], 1, 'medium')
 	options.args.bagsDisabled = ACH:Description(L["Enable ElvUI's bag module and reload your UI to display Scrap markers. Help and download links remain available."], 2, 'medium', nil, nil, nil, nil, 'full', function() return B.Initialized end)
 	options.args.spotlightDisabled = ACH:Description(L["Scrap's item markers are unavailable. If Bagnon or Bagnonium is enabled, disable it and reload your UI to use Scrap Support."], 3, 'medium', nil, nil, nil, nil, 'full', function() return _G.Scrap and _G.Scrap.Spotlight end)
 	options.args.scrapSettings = ACH:Execute(L["Open Scrap Settings"], L["Configure Scrap's junk rules, icons, and glow."], 4, function()

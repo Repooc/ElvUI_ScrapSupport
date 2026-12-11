@@ -13,7 +13,7 @@ function SS:UpdateSlot(_, frame, bagID, slotID)
 	if not (Scrap and Scrap.sets and Spotlight and Spotlight.Icons and Spotlight.Glows) then return end
 	local bag = frame.Bags[bagID]
 	local slot = bag and bag[slotID]
-	if not slot or bagID <= -1 then return end
+	if not slot then return end
 
 	local itemID = GetContainerItemID(bagID, slotID)
 	local isJunk = itemID and Scrap:IsJunk(itemID, bagID, slotID)
@@ -27,13 +27,12 @@ end
 
 function SS:UpdateAll()
 	if not self.Initialized then return end
-	local container = _G.ElvUI_ContainerFrame
-	if not container then return end
-
-	for bagID, bag in pairs(container.Bags) do
-		local numSlots = tonumber(bag.numSlots) or 0
-		for slotID = 1, numSlots do
-			self:UpdateSlot(nil, container, bagID, slotID)
+	for _, container in pairs(B.BagFrames) do
+		for bagID in pairs(container.Bags) do
+			local numSlots = B:GetContainerNumSlots(bagID)
+			for slotID = 1, numSlots do
+				self:UpdateSlot(nil, container, bagID, slotID)
+			end
 		end
 	end
 end

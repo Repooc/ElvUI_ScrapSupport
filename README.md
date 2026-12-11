@@ -7,9 +7,9 @@
 [![Patreon](https://img.shields.io/badge/Patreon-F96854?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/repoocreforged) [![ko-fi](https://img.shields.io/badge/_-KO--FI-red?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/repoocreforged) 
 
 
-Use Scrap (Junk Seller) with ElvUI's bags and see which items Scrap marks as junk.
+Use Scrap (Junk Seller) with ElvUI's bags and bank and see which items Scrap marks as junk.
 
-**Scrap Support (ElvUI Plugin)** displays Scrap's junk icons and glow on ElvUI bag slots. Configure junk rules, icons, and glow in Scrap; this plugin connects its markers to ElvUI.
+**Scrap Support (ElvUI Plugin)** displays Scrap's junk icons and glow on ElvUI bag and bank slots. Configure junk rules, icons, and glow in Scrap; this plugin connects its markers to ElvUI.
 
 ### Features:
 - **Settings and Help:** Open ElvUI > Repooc Reforged Plugins > Scrap Support for shortcuts to Scrap and ElvUI bag settings, version information, and support links. This plugin has no separate junk rules or marker settings.
