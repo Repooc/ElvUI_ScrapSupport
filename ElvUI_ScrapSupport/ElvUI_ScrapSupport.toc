@@ -1,11 +1,13 @@
 ## Interface: 120005, 50503, 38001, 20505, 11508
 ## Title: |cff1784d1ElvUI|r |cff00FF98Scrap|r |cffA330C9Support|r
 ## Author: Repooc
-## Version: 2.2
+## Version: @project-version@
+## X-PreviousVersion: 2.2
 ## RequiredDeps: ElvUI, Scrap
 ## DefaultState: Enabled
 ## X-Curse-Project-ID: 1033962
 ## X-Wago-ID: nGvpQW6x
 ## IconTexture: Interface\AddOns\ElvUI_ScrapSupport\Logo
 
-init.lua
+Init.lua
+Core.lua

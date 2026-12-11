@@ -1,15 +1,16 @@
 local E = unpack(ElvUI)
 local B = E:GetModule('Bags')
+local AddOnName = ...
+local SS = E:GetModule(AddOnName)
 
 local _G = _G
 local GetContainerItemID = C_Container and C_Container.GetContainerItemID or _G.GetContainerItemID
 local Scrap = _G.Scrap
-if not Scrap then return end
 
-local Spotlight = _G.Scrap.Spotlight
-
-local function UpdateSlot(_, frame, bagID, slotID)
-	if not frame then return end
+function SS:UpdateSlot(_, frame, bagID, slotID)
+	if not self.Initialized or not frame then return end
+	local Spotlight = Scrap and Scrap.Spotlight
+	if not (Scrap and Scrap.sets and Spotlight and Spotlight.Icons and Spotlight.Glows) then return end
 	local bag = frame.Bags[bagID]
 	local slot = bag and bag[slotID]
 	if not slot or bagID <= -1 then return end
@@ -24,18 +25,31 @@ local function UpdateSlot(_, frame, bagID, slotID)
 	glow:SetShown(isJunk and Scrap.sets.glow)
 end
 
-local function UpdateAll()
+function SS:UpdateAll()
+	if not self.Initialized then return end
 	local container = _G.ElvUI_ContainerFrame
 	if not container then return end
 
 	for bagID, bag in pairs(container.Bags) do
 		local numSlots = tonumber(bag.numSlots) or 0
 		for slotID = 1, numSlots do
-			UpdateSlot(nil, container, bagID, slotID)
+			self:UpdateSlot(nil, container, bagID, slotID)
 		end
 	end
 end
 
-hooksecurefunc(Scrap, 'ToggleJunk', UpdateAll)
-hooksecurefunc(B, 'UpdateSlot', UpdateSlot)
-Scrap:RegisterSignal('LIST_CHANGED', UpdateAll)
+function SS:Initialize()
+	if self.Initialized or not B.Initialized or not Scrap then return end
+	self:SecureHook(B, 'UpdateSlot')
+	self.Initialized = true
+	self:UpdateAll()
+end
+
+if Scrap then
+	-- WildAddon loads this module after Scrap's settings and Spotlight caches.
+	local listener = Scrap:NewModule(AddOnName)
+	function listener:OnLoad()
+		self:RegisterSignal('LIST_CHANGED', function() SS:UpdateAll() end)
+		SS:UpdateAll()
+	end
+end
