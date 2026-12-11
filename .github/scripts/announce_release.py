@@ -18,7 +18,8 @@ ADDON_PAGES = (
     ("Wago", "https://addons.wago.io/addons/scrap-support-elvui-plugin"),
 )
 COMMUNITY = (
-    ("Addon Support", "https://repoocreforged.dev/discord"),
+    ("Addon Support", "https://discord.com/channels/1162274244487561216/1168228923411284048"),
+    ("Join Discord", "https://repoocreforged.dev/discord"),
     ("Support Repooc Reforged", "https://discord.com/servers/repooc-reforged-1162274244487561216"),
 )
 
