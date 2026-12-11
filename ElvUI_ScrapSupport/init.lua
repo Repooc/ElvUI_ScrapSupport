@@ -28,18 +28,10 @@ local function UpdateAll()
 	local container = _G.ElvUI_ContainerFrame
 	if not container then return end
 
-	for k, frame in pairs(container.Bags) do
-		if not E.Retail then
-			k = k-1
-		end
-
-		local numSlots = frame.numSlots
-		if not numSlots then return end
-		if type(numSlots) == 'string' then numSlots = tonumber(numSlots) end
-		for i = 1, numSlots do
-			local slot = _G['ElvUI_ContainerFrameBag'..k..'Slot'..i]
-			if not slot then return end
-			UpdateSlot(nil, container, slot.BagID, slot.SlotID)
+	for bagID, bag in pairs(container.Bags) do
+		local numSlots = tonumber(bag.numSlots) or 0
+		for slotID = 1, numSlots do
+			UpdateSlot(nil, container, bagID, slotID)
 		end
 	end
 end
