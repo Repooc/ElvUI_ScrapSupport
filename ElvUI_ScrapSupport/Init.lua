@@ -18,7 +18,7 @@ SS.Title = C_AddOns.GetAddOnMetadata(AddOnName, 'Title')
 SS.Version = GetVersion()
 
 local function Initialize()
-	EP:RegisterPlugin(AddOnName, nil, nil, SS.Version)
+	EP:RegisterPlugin(AddOnName, function() SS:GetOptions() end, nil, SS.Version)
 	SS:Initialize()
 end
 EP:HookInitialize(SS, Initialize)

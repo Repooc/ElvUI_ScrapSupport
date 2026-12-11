@@ -9,5 +9,7 @@
 ## X-Wago-ID: nGvpQW6x
 ## IconTexture: Interface\AddOns\ElvUI_ScrapSupport\Logo
 
+Locales\Load_Locales.xml
 Init.lua
 Core.lua
+Options.lua
