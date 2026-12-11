@@ -30,7 +30,7 @@ Existing repository secret names were verified on 2026-12-10; values were not re
 - `DEPLOY_REPOOC_ORG`: optional community website refresh; its failure does not block the announcement.
 - Repository variable `DISCORD_RELEASE_FORMAT`: `embed` or `v2`. Currently set to `v2`; workflow defaults to `embed` when absent.
 
-Release news channel remains `1164433316976537620`. All plugin support links point to the shared support channel `1168228923411284048`. An existing secret named `DISCORD_NEWS_CHANNEL_ID` is not consumed; the workflow retains the established channel ID explicitly.
+Release news channel remains `1164433316976537620`. All plugin support links use the canonical URL `https://repoocreforged.dev/discord`; do not replace it with a direct Discord channel link. An existing secret named `DISCORD_NEWS_CHANNEL_ID` is not consumed; the workflow retains the established channel ID explicitly.
 
 Actions are enabled. Repository default token permissions are read-only; the release workflow explicitly requests the write permission it needs. Branch protection may still require adapting the source-version push job if direct bot pushes are blocked.
 

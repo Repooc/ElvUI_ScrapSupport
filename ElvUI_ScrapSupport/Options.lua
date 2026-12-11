@@ -20,7 +20,7 @@ local function GetMainCategory()
 		local links = {
 			{ 'curse', L["Addons on CurseForge"], 'https://legacy.curseforge.com/members/repooc/projects' },
 			{ 'wago', L["Addons on Wago"], 'https://addons.wago.io/user/Repooc' },
-			{ 'discord', L["Discord"], 'https://discord.com/channels/1162274244487561216/1168228923411284048' }
+			{ 'discord', L["Discord"], 'https://repoocreforged.dev/discord' }
 		}
 		for index, link in ipairs(links) do
 			local url = link[3]
@@ -70,7 +70,7 @@ function SS:GetOptions()
 		{ 'wago', L["Wago Page"], 'https://addons.wago.io/addons/scrap-support-elvui-plugin' },
 		{ 'curse', L["CurseForge Page"], 'https://www.curseforge.com/wow/addons/scrap-support-elvui-plugin' },
 		{ 'git', L["Ticket Tracker"], 'https://github.com/Repooc/ElvUI_ScrapSupport/issues' },
-		{ 'discord', L["Discord"], 'https://discord.com/channels/1162274244487561216/1168228923411284048' }
+		{ 'discord', L["Discord"], 'https://repoocreforged.dev/discord' }
 	}
 	for index, link in ipairs(links) do
 		local url = link[3]
