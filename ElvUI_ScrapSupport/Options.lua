@@ -20,7 +20,7 @@ local function GetMainCategory()
 		local links = {
 			{ 'curse', L["Addons on CurseForge"], 'https://legacy.curseforge.com/members/repooc/projects' },
 			{ 'wago', L["Addons on Wago"], 'https://addons.wago.io/user/Repooc' },
-			{ 'discord', L["Discord"], 'https://repoocreforged.dev/discord' }
+			{ 'discord', L["Discord"], 'https://discord.com/channels/1162274244487561216/1168228923411284048' }
 		}
 		for index, link in ipairs(links) do
 			local url = link[3]
@@ -50,7 +50,7 @@ function SS:GetOptions()
 	local options = ACH:Group(title, nil, 7, 'tab')
 	rrp.args.scrapsupport = options
 
-	options.args.version = ACH:Header(title..' — |cff99ff33'..SS.Version..'|r', 0)
+	options.args.version = ACH:Header(title..' — |cff99ff33'..SS.versionString..'|r', 0)
 	options.args.description = ACH:Description(L["Scrap Support displays Scrap's junk icons and glow in ElvUI bags. Configure junk rules and markers in Scrap."], 1, 'medium')
 	options.args.bagsDisabled = ACH:Description(L["Enable ElvUI's bag module and reload your UI to display Scrap markers. Help and download links remain available."], 2, 'medium', nil, nil, nil, nil, 'full', function() return B.Initialized end)
 	options.args.spotlightDisabled = ACH:Description(L["Scrap's item markers are unavailable. If Bagnon or Bagnonium is enabled, disable it and reload your UI to use Scrap Support."], 3, 'medium', nil, nil, nil, nil, 'full', function() return _G.Scrap and _G.Scrap.Spotlight end)
@@ -70,7 +70,7 @@ function SS:GetOptions()
 		{ 'wago', L["Wago Page"], 'https://addons.wago.io/addons/scrap-support-elvui-plugin' },
 		{ 'curse', L["CurseForge Page"], 'https://www.curseforge.com/wow/addons/scrap-support-elvui-plugin' },
 		{ 'git', L["Ticket Tracker"], 'https://github.com/Repooc/ElvUI_ScrapSupport/issues' },
-		{ 'discord', L["Discord"], 'https://repoocreforged.dev/discord' }
+		{ 'discord', L["Discord"], 'https://discord.com/channels/1162274244487561216/1168228923411284048' }
 	}
 	for index, link in ipairs(links) do
 		local url = link[3]

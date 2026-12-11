@@ -14,6 +14,8 @@ Notes include `feat`, `fix`, and `perf` commit subjects, grouped as Added, Fixed
 
 ## Client metadata
 
+ElvUI 16.04 is the minimum supported baseline. Its tagged source was checked for the bag-frame list, slot-update signature, and slot-count helper used by this plugin. Earlier versions have not been qualified.
+
 Current interface targets are the intersection of ElvUI's and Scrap 12.1.13's declarations: `11509, 16001, 20506, 50504, 120107`. Titan `38002` and Retail PTR `120200` remain unverified with Scrap. Ordinary Wrath `30404` metadata does not establish Titan support. In-game verification of the updated plugin remains pending; revisit these targets before publishing a release.
 
 ## Repository secrets and variables
@@ -28,7 +30,7 @@ Existing repository secret names were verified on 2026-12-10; values were not re
 - `DEPLOY_REPOOC_ORG`: optional community website refresh; its failure does not block the announcement.
 - Repository variable `DISCORD_RELEASE_FORMAT`: `embed` or `v2`. Currently set to `v2`; workflow defaults to `embed` when absent.
 
-Release news channel remains `1164433316976537620`. ScrapSupport's support link points to channel `1249437456256991386`. An existing secret named `DISCORD_NEWS_CHANNEL_ID` is not consumed; the workflow retains the established channel ID explicitly.
+Release news channel remains `1164433316976537620`. All plugin support links point to the shared support channel `1168228923411284048`. An existing secret named `DISCORD_NEWS_CHANNEL_ID` is not consumed; the workflow retains the established channel ID explicitly.
 
 Actions are enabled. Repository default token permissions are read-only; the release workflow explicitly requests the write permission it needs. Branch protection may still require adapting the source-version push job if direct bot pushes are blocked.
 
