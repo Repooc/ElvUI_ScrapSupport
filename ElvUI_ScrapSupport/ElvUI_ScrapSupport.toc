@@ -3,7 +3,7 @@
 ## Notes: Displays Scrap's junk icons and glow in ElvUI inventory.
 ## Author: Repooc
 ## Version: @project-version@
-## X-PreviousVersion: 2.2
+## X-PreviousVersion: 2.3
 ## RequiredDeps: ElvUI, Scrap
 ## DefaultState: Enabled
 ## X-Curse-Project-ID: 1033962
