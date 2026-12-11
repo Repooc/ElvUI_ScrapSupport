@@ -47,7 +47,7 @@ end
 function SS:GetOptions()
 	local rrp = GetMainCategory()
 	local title = SS.Title:gsub('^.-|r%s', '')
-	local options = ACH:Group(title, nil, 7, 'tab')
+	local options = ACH:Group(title, nil, 6, 'tab')
 	rrp.args.scrapsupport = options
 
 	options.args.version = ACH:Header(title..' — |cff99ff33'..SS.versionString..'|r', 0)
