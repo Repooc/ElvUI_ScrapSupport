@@ -18,11 +18,15 @@ function SS:UpdateSlot(_, frame, bagID, slotID)
 	local itemID = GetContainerItemID(bagID, slotID)
 	local isJunk = itemID and Scrap:IsJunk(itemID, bagID, slotID)
 
-	local icon = (slot.JunkIcon or Spotlight.Icons[slot] or Spotlight:NewIcon(slot))
-	local glow = (Spotlight.Glows[slot] or Spotlight:NewGlow(slot))
+	local showIcon = isJunk and Scrap.sets.icons
+	local icon = slot.JunkIcon or Spotlight.Icons[slot]
+	if not icon and showIcon then icon = Spotlight:NewIcon(slot) end
+	if icon then icon:SetShown(showIcon) end
 
-	icon:SetShown(isJunk and Scrap.sets.icons)
-	glow:SetShown(isJunk and Scrap.sets.glow)
+	local showGlow = isJunk and Scrap.sets.glow
+	local glow = Spotlight.Glows[slot]
+	if not glow and showGlow then glow = Spotlight:NewGlow(slot) end
+	if glow then glow:SetShown(showGlow) end
 end
 
 function SS:UpdateAll()
