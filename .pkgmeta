@@ -1,7 +1,7 @@
 package-as: ElvUI_ScrapSupport
 enable-nolib-creation: no
 manual-changelog:
-    filename: CHANGELOG.md
+    filename: .release/CHANGELOG.md
     markup-type: markdown
 move-folders:
     ElvUI_ScrapSupport/ElvUI_ScrapSupport: ElvUI_ScrapSupport
@@ -12,5 +12,7 @@ ignore:
   - .gitignore
   - .vscode
   - README.md
+  - CHANGELOG.md
   - tests
   - docs
+  - .release

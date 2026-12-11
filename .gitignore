@@ -63,3 +63,7 @@ $RECYCLE.BIN/
 
 /docs/
 /tests/
+
+# Generated build output
+/.release/
+__pycache__/
