@@ -51,14 +51,12 @@ function SS:GetOptions()
 	rrp.args.scrapsupport = options
 
 	options.args.version = ACH:Header(title..' — |cff99ff33'..SS.versionString..'|r', 0)
-	options.args.description = ACH:Description(L["Scrap Support displays Scrap's junk icons and glow in ElvUI bags and banks. Configure junk rules and markers in Scrap."], 1, 'medium')
+	options.args.description = ACH:Description(L["Scrap Support displays Scrap2 tag icons and glow in ElvUI bags and banks."], 1, 'medium')
 	options.args.bagsDisabled = ACH:Description(L["Enable ElvUI's bag module and reload your UI to display Scrap markers. Help and download links remain available."], 2, 'medium', nil, nil, nil, nil, 'full', function() return B.Initialized end)
-	options.args.spotlightDisabled = ACH:Description(L["Scrap's item markers are unavailable. If Bagnon or Bagnonium is enabled, disable it and reload your UI to use Scrap Support."], 3, 'medium', nil, nil, nil, nil, 'full', function() return _G.Scrap and _G.Scrap.Spotlight end)
-	options.args.scrapSettings = ACH:Execute(L["Open Scrap Settings"], L["Configure Scrap's junk rules, icons, and glow."], 4, function()
-		if C_AddOns.LoadAddOn('Scrap_Config') and _G.Scrap and _G.Scrap.Options and _G.Scrap.Options.Main then
-			_G.Scrap.Options.Main:Open()
-		end
-	end, nil, nil, 240)
+	options.args.spotlightDisabled = ACH:Description(L["Scrap Support requires Scrap2. Update Scrap and reload your UI."], 3, 'medium', nil, nil, nil, nil, 'full', function() return _G.Scrap2 and _G.Scrap2.Spotlight end)
+	options.args.scrapSettings = ACH:Execute(L["Toggle Scrap2 Window"], L["Configure Scrap2 tags, icons, and glow."], 4, function()
+		_G.Scrap2:ToggleWindow()
+	end, nil, nil, 240, nil, nil, function() return not _G.Scrap2 end)
 	options.args.bagSettings = ACH:Execute(L["Open ElvUI Bag Settings"], nil, 5, function() E.Libs.AceConfigDialog:SelectGroup('ElvUI', 'bags') end, nil, nil, 240)
 
 	local help = ACH:Group(L["Help"], nil, 99)
