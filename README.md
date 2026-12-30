@@ -7,15 +7,8 @@
 [![Patreon](https://img.shields.io/badge/Patreon-F96854?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/repoocreforged) [![ko-fi](https://img.shields.io/badge/_-KO--FI-red?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/repoocreforged) 
 
 
-Use Scrap (Junk Seller) with ElvUI's bags and bank and see which items Scrap marks as junk.
+**Scrap Support (ElvUI Plugin)** displays Scrap2 tag icons and glow in ElvUI bags and banks. Configure tags, colors, and markers in Scrap2 with `/scrap`.
 
-**Scrap Support (ElvUI Plugin)** displays Scrap's junk icons and glow on ElvUI bag and bank slots. Configure junk rules, icons, and glow in Scrap; this plugin connects its markers to ElvUI.
+Enable ElvUI's bag module, then open ElvUI > Repooc Reforged Plugins > Scrap Support for shortcuts to the Scrap2 window and ElvUI bag settings, version information, and support links.
 
-### Features:
-- **Settings and Help:** Open ElvUI > Repooc Reforged Plugins > Scrap Support for shortcuts to Scrap and ElvUI bag settings, version information, and support links. This plugin has no separate junk rules or marker settings.
-
-Enable ElvUI's bag module to display the markers. Scrap disables its item-marker module when Bagnon or Bagnonium is loaded; disable those addons and reload your UI to use Scrap Support.
-
-*Requires [ElvUI](https://tukui.org/elvui) 16.04 or later and [Scrap (Junk Seller)](https://www.curseforge.com/wow/addons/scrap).*
-
-Download now and get your scrap on!
+*Requires [ElvUI](https://tukui.org/elvui) 16.04 or later and [Scrap2: The Last Airbender](https://www.curseforge.com/wow/addons/scrap). The original Scrap is no longer supported.*
