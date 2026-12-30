@@ -3,7 +3,7 @@
 ## Notes: Displays Scrap2 tag icons and glow in ElvUI inventory.
 ## Author: Repooc
 ## Version: @project-version@
-## X-PreviousVersion: 2.4
+## X-PreviousVersion: 2.5
 ## RequiredDeps: ElvUI, Scrap
 ## DefaultState: Enabled
 ## X-Curse-Project-ID: 1033962
